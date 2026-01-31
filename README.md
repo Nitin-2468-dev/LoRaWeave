@@ -1,4 +1,5 @@
 # LoRaWeave
+<img width="1200" height="968" alt="Document1" src="https://github.com/user-attachments/assets/7e376f48-9d0d-4cae-8d25-1d91e2a9f9ad" />
 
 ## What is this project?
 
